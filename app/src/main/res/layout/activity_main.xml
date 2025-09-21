@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="30dp"
+    tools:context=".MainActivity">
+
+
+    //Longitude display
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Longitude:"
+
+        />
+    <TextView
+        android:id="@+id/textView_Long"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:textAppearance="@android:style/TextAppearance.DeviceDefault"
+        android:textSize="21sp"
+        />
+
+    //Latitude display
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Latitude:"
+        />
+    <TextView
+        android:id="@+id/textView_Lat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:textAppearance="@android:style/TextAppearance.DeviceDefault"
+        android:textSize="21sp"
+        />
+
+    //Space
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="15dp"
+        />
+
+    //Text box to enter Name
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Name" />
+    <EditText
+        android:id="@+id/editText_Name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="textPersonName"
+        android:text="" />
+
+    //Text box to enter Notes
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Notes" />
+    <EditText
+        android:id="@+id/editText_Notes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="textPersonName"
+        android:text="" />
+
+    //Button to add data
+    <Button
+        android:id="@+id/Button_AddData"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="8dp"
+        android:onClick="onClickStop"
+        android:text="Add Location"
+        />
+
+    //Space
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="15dp"
+        />
+
+    //Text box to enter ID
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ID" />
+    <EditText
+        android:id="@+id/editText_ID"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="textPersonName"
+        android:text="" />
+
+    //Button to update the location record
+    <Button
+        android:id="@+id/Button_UpdateData"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="8dp"
+        android:onClick="onClickStop"
+        android:text="Update Location"
+        />
+
+    //Button to delete the data record
+    <Button
+        android:id="@+id/Button_DeleteData"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="8dp"
+        android:onClick="onClickStop"
+        android:text="Delete Location"
+        />
+
+    //Button to delete all data records
+    <Button
+        android:id="@+id/Button_DeleteAllData"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="8dp"
+        android:onClick="onClickStop"
+        android:text="Delete All Locations"
+        />
+
+    //Button to view all data records
+    <Button
+        android:id="@+id/Button_ViewData"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="8dp"
+        android:onClick="onClickStop"
+        android:text="View Locations"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/cardview_dark_background"
+        />
+
+
+
+
+
+
+
+
+
+
+    <!--
+    <Button
+        android:id="@+id/Button_start"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="20dp"
+        android:onClick="onClickStart"
+        android:text="Start"
+        />
+
+
+
+    <Button
+        android:id="@+id/Button_stop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="8dp"
+        android:onClick="onClickStop"
+        android:text="Stop"
+        />
+
+        -->
+
+
+
+    <!--
+        <Button
+            android:id="@+id/Button_reset"
+            android:layout_width= "match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="8dp"
+            android:onClick="onClickReset"
+            android:text="Reset"
+            />
+    -->
+
+    <!--
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Distance:"
+        android:textAppearance="@android:style/TextAppearance.DeviceDefault"
+        android:textSize="18sp"
+        />
+    <TextView
+        android:id="@+id/TextView_distance"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0m"
+        android:textAppearance="@android:style/TextAppearance.DeviceDefault"
+        android:textSize="21sp"
+        />
+-->
+
+</LinearLayout>
